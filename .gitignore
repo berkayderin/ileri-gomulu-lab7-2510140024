@@ -1,0 +1,7 @@
+# Model ve etiketler lab7/indir.sh ile indirilir
+lab7/model/
+
+# Python / macOS
+__pycache__/
+.venv/
+.DS_Store
