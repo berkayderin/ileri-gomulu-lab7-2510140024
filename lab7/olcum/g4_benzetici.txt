@@ -1,0 +1,33 @@
+== benzetici: durgun
+durgun     olasılık=1.00  çıkarım=0.90 ms
+durgun     olasılık=1.00  çıkarım=0.25 ms
+durgun     olasılık=1.00  çıkarım=0.24 ms
+durgun     olasılık=1.00  çıkarım=0.23 ms
+durgun     olasılık=1.00  çıkarım=0.35 ms
+durgun     olasılık=1.00  çıkarım=0.23 ms
+durgun     olasılık=1.00  çıkarım=0.21 ms
+durgun     olasılık=1.00  çıkarım=0.23 ms
+durgun     olasılık=1.00  çıkarım=0.22 ms
+ortalama çıkarım süresi: 0.32 ms (9 çıkarım)
+== benzetici: yuruyus
+yuruyus    olasılık=1.00  çıkarım=0.88 ms
+yuruyus    olasılık=1.00  çıkarım=0.25 ms
+yuruyus    olasılık=1.00  çıkarım=0.24 ms
+yuruyus    olasılık=1.00  çıkarım=0.33 ms
+yuruyus    olasılık=1.00  çıkarım=0.23 ms
+yuruyus    olasılık=1.00  çıkarım=0.22 ms
+yuruyus    olasılık=1.00  çıkarım=0.23 ms
+yuruyus    olasılık=1.00  çıkarım=0.22 ms
+yuruyus    olasılık=0.96  çıkarım=0.23 ms
+ortalama çıkarım süresi: 0.31 ms (9 çıkarım)
+== benzetici: sallama
+sallama    olasılık=1.00  çıkarım=0.91 ms
+sallama    olasılık=1.00  çıkarım=0.26 ms
+sallama    olasılık=1.00  çıkarım=0.35 ms
+sallama    olasılık=1.00  çıkarım=0.23 ms
+sallama    olasılık=1.00  çıkarım=0.23 ms
+sallama    olasılık=1.00  çıkarım=0.23 ms
+sallama    olasılık=1.00  çıkarım=0.23 ms
+sallama    olasılık=1.00  çıkarım=0.24 ms
+sallama    olasılık=1.00  çıkarım=0.23 ms
+ortalama çıkarım süresi: 0.32 ms (9 çıkarım)

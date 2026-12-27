@@ -1,0 +1,12 @@
+kart        : Raspberry Pi 4 Model B Rev 1.2
+bellek      : MemTotal:        3886840 kB
+sistem      : Debian GNU/Linux 13 (trixie) | çekirdek 6.18.50+rpt-rpi-v8
+python      : 3.13.5 | onnxruntime 1.32.0 | numpy 2.5.5
+görüntü     : cay.jpg (960, 720) | tekrar: 100
+
+ön işleme: medyan 17.3 ms, p95 17.5 ms
+
+iş parç. |   ilk | ortalama | medyan |   p95 | en büyük | sıcaklık önce -> sonra | throttled
+       1 | 129.8 |    117.5 |  117.2 | 118.9 |    120.3 |    45.2'C -> 46.7'C    | 0x0
+       2 |  71.3 |     69.2 |   69.0 |  70.2 |     71.4 |    46.7'C -> 50.6'C    | 0x0
+       4 |  53.5 |     48.3 |   48.2 |  49.0 |     50.4 |    49.6'C -> 53.5'C    | 0x0

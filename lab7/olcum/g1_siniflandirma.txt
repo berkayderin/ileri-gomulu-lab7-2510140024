@@ -1,0 +1,31 @@
+giriş: input ['batch_size', 3, 224, 224] tensor(float)   çıkış: output ['batch_size', 1000]
+
+cay.jpg
+  0.424  beer glass
+  0.135  bottlecap
+  0.037  goblet
+
+kedi.jpg
+  0.524  tabby, tabby cat
+  0.383  tiger cat
+  0.088  Egyptian cat
+
+klavye.jpg
+  0.478  computer keyboard, keypad
+  0.244  notebook, notebook computer
+  0.123  laptop, laptop computer
+
+muz.jpg
+  1.000  banana
+  0.000  spaghetti squash
+  0.000  acorn squash
+
+okul_otobusu.jpg
+  0.997  school bus
+  0.002  trolleybus, trolley coach, trackless trolley
+  0.001  passenger car, coach, carriage
+
+samoyed.jpg
+  0.981  Samoyed, Samoyede
+  0.013  Arctic fox, white fox, Alopex lagopus
+  0.002  white wolf, Arctic wolf, Canis lupus tundrarum

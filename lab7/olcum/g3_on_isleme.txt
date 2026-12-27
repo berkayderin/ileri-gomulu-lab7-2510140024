@@ -1,0 +1,36 @@
+
+cay.jpg
+  doğru              0.424  beer glass               doğru ön işlemedeki sınıfın olasılığı: 0.424
+  normalizasyon yok  0.905  beer glass               doğru ön işlemedeki sınıfın olasılığı: 0.905
+  BGR                0.153  beer glass               doğru ön işlemedeki sınıfın olasılığı: 0.153
+  ikisi birden       0.747  beer glass               doğru ön işlemedeki sınıfın olasılığı: 0.747
+
+kedi.jpg
+  doğru              0.524  tabby                    doğru ön işlemedeki sınıfın olasılığı: 0.524
+  normalizasyon yok  0.906  Egyptian cat             doğru ön işlemedeki sınıfın olasılığı: 0.052   <- sınıf değişti
+  BGR                0.369  Egyptian cat             doğru ön işlemedeki sınıfın olasılığı: 0.265   <- sınıf değişti
+  ikisi birden       0.903  Egyptian cat             doğru ön işlemedeki sınıfın olasılığı: 0.022   <- sınıf değişti
+
+klavye.jpg
+  doğru              0.478  computer keyboard        doğru ön işlemedeki sınıfın olasılığı: 0.478
+  normalizasyon yok  0.626  computer keyboard        doğru ön işlemedeki sınıfın olasılığı: 0.626
+  BGR                0.510  computer keyboard        doğru ön işlemedeki sınıfın olasılığı: 0.510
+  ikisi birden       0.630  computer keyboard        doğru ön işlemedeki sınıfın olasılığı: 0.630
+
+muz.jpg
+  doğru              1.000  banana                   doğru ön işlemedeki sınıfın olasılığı: 1.000
+  normalizasyon yok  1.000  banana                   doğru ön işlemedeki sınıfın olasılığı: 1.000
+  BGR                0.985  banana                   doğru ön işlemedeki sınıfın olasılığı: 0.985
+  ikisi birden       0.889  banana                   doğru ön işlemedeki sınıfın olasılığı: 0.889
+
+okul_otobusu.jpg
+  doğru              0.997  school bus               doğru ön işlemedeki sınıfın olasılığı: 0.997
+  normalizasyon yok  0.987  school bus               doğru ön işlemedeki sınıfın olasılığı: 0.987
+  BGR                0.710  trolleybus               doğru ön işlemedeki sınıfın olasılığı: 0.145   <- sınıf değişti
+  ikisi birden       0.219  streetcar                doğru ön işlemedeki sınıfın olasılığı: 0.023   <- sınıf değişti
+
+samoyed.jpg
+  doğru              0.981  Samoyed                  doğru ön işlemedeki sınıfın olasılığı: 0.981
+  normalizasyon yok  0.776  Samoyed                  doğru ön işlemedeki sınıfın olasılığı: 0.776
+  BGR                0.964  Samoyed                  doğru ön işlemedeki sınıfın olasılığı: 0.964
+  ikisi birden       0.928  Samoyed                  doğru ön işlemedeki sınıfın olasılığı: 0.928
